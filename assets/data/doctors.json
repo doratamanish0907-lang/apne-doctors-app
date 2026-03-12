@@ -1,0 +1,452 @@
+[
+  {
+    "doctor_id": 1,
+    "doctor_name": "Dr Raj Sharma",
+    "specialization": "Cardiologist",
+    "experience_years": 12,
+    "hospital": "Apollo Hospital",
+    "consultation_fee": 800,
+    "rating": 4.6
+  },
+  {
+    "doctor_id": 2,
+    "doctor_name": "Dr Meera Kapoor",
+    "specialization": "Neurologist",
+    "experience_years": 10,
+    "hospital": "Fortis Hospital",
+    "consultation_fee": 900,
+    "rating": 4.7
+  },
+  {
+    "doctor_id": 3,
+    "doctor_name": "Dr Amit Singh",
+    "specialization": "General Physician",
+    "experience_years": 8,
+    "hospital": "Max Hospital",
+    "consultation_fee": 500,
+    "rating": 4.4
+  },
+  {
+    "doctor_id": 4,
+    "doctor_name": "Dr Priya Gupta",
+    "specialization": "Dermatologist",
+    "experience_years": 9,
+    "hospital": "Apollo Hospital",
+    "consultation_fee": 700,
+    "rating": 4.5
+  },
+  {
+    "doctor_id": 5,
+    "doctor_name": "Dr Rahul Verma",
+    "specialization": "Orthopedic",
+    "experience_years": 11,
+    "hospital": "Medanta Hospital",
+    "consultation_fee": 850,
+    "rating": 4.6
+  },
+  {
+    "doctor_id": 6,
+    "doctor_name": "Dr Neha Bansal",
+    "specialization": "Pediatrician",
+    "experience_years": 7,
+    "hospital": "Fortis Hospital",
+    "consultation_fee": 600,
+    "rating": 4.3
+  },
+  {
+    "doctor_id": 7,
+    "doctor_name": "Dr Arjun Mehta",
+    "specialization": "ENT Specialist",
+    "experience_years": 9,
+    "hospital": "Max Hospital",
+    "consultation_fee": 650,
+    "rating": 4.4
+  },
+  {
+    "doctor_id": 8,
+    "doctor_name": "Dr Kavita Iyer",
+    "specialization": "Gynecologist",
+    "experience_years": 13,
+    "hospital": "Apollo Hospital",
+    "consultation_fee": 900,
+    "rating": 4.8
+  },
+  {
+    "doctor_id": 9,
+    "doctor_name": "Dr Sameer Khan",
+    "specialization": "Pulmonologist",
+    "experience_years": 10,
+    "hospital": "Medanta Hospital",
+    "consultation_fee": 850,
+    "rating": 4.5
+  },
+  {
+    "doctor_id": 10,
+    "doctor_name": "Dr Anjali Desai",
+    "specialization": "Endocrinologist",
+    "experience_years": 11,
+    "hospital": "Fortis Hospital",
+    "consultation_fee": 950,
+    "rating": 4.7
+  },
+  {
+    "doctor_id": 11,
+    "doctor_name": "Dr Rohit Agarwal",
+    "specialization": "Cardiologist",
+    "experience_years": 14,
+    "hospital": "AIIMS Delhi",
+    "consultation_fee": 1000,
+    "rating": 4.8
+  },
+  {
+    "doctor_id": 12,
+    "doctor_name": "Dr Sneha Malhotra",
+    "specialization": "Neurologist",
+    "experience_years": 9,
+    "hospital": "Max Hospital",
+    "consultation_fee": 920,
+    "rating": 4.5
+  },
+  {
+    "doctor_id": 13,
+    "doctor_name": "Dr Varun Khanna",
+    "specialization": "General Physician",
+    "experience_years": 6,
+    "hospital": "Apollo Hospital",
+    "consultation_fee": 450,
+    "rating": 4.2
+  },
+  {
+    "doctor_id": 14,
+    "doctor_name": "Dr Nidhi Sethi",
+    "specialization": "Dermatologist",
+    "experience_years": 10,
+    "hospital": "Fortis Hospital",
+    "consultation_fee": 720,
+    "rating": 4.6
+  },
+  {
+    "doctor_id": 15,
+    "doctor_name": "Dr Karan Bhatia",
+    "specialization": "Orthopedic",
+    "experience_years": 12,
+    "hospital": "Medanta Hospital",
+    "consultation_fee": 880,
+    "rating": 4.5
+  },
+  {
+    "doctor_id": 16,
+    "doctor_name": "Dr Pooja Nair",
+    "specialization": "Pediatrician",
+    "experience_years": 8,
+    "hospital": "Apollo Hospital",
+    "consultation_fee": 640,
+    "rating": 4.4
+  },
+  {
+    "doctor_id": 17,
+    "doctor_name": "Dr Siddharth Jain",
+    "specialization": "ENT Specialist",
+    "experience_years": 11,
+    "hospital": "Fortis Hospital",
+    "consultation_fee": 690,
+    "rating": 4.5
+  },
+  {
+    "doctor_id": 18,
+    "doctor_name": "Dr Aarti Menon",
+    "specialization": "Gynecologist",
+    "experience_years": 15,
+    "hospital": "Max Hospital",
+    "consultation_fee": 950,
+    "rating": 4.7
+  },
+  {
+    "doctor_id": 19,
+    "doctor_name": "Dr Faisal Qureshi",
+    "specialization": "Pulmonologist",
+    "experience_years": 9,
+    "hospital": "Medanta Hospital",
+    "consultation_fee": 830,
+    "rating": 4.4
+  },
+  {
+    "doctor_id": 20,
+    "doctor_name": "Dr Ritu Arora",
+    "specialization": "Endocrinologist",
+    "experience_years": 13,
+    "hospital": "Apollo Hospital",
+    "consultation_fee": 970,
+    "rating": 4.6
+  },
+  {
+    "doctor_id": 21,
+    "doctor_name": "Dr Manish Yadav",
+    "specialization": "Cardiologist",
+    "experience_years": 10,
+    "hospital": "Fortis Hospital",
+    "consultation_fee": 820,
+    "rating": 4.4
+  },
+  {
+    "doctor_id": 22,
+    "doctor_name": "Dr Ankit Tiwari",
+    "specialization": "Neurologist",
+    "experience_years": 8,
+    "hospital": "AIIMS Delhi",
+    "consultation_fee": 910,
+    "rating": 4.5
+  },
+  {
+    "doctor_id": 23,
+    "doctor_name": "Dr Radhika Sharma",
+    "specialization": "General Physician",
+    "experience_years": 7,
+    "hospital": "Max Hospital",
+    "consultation_fee": 480,
+    "rating": 4.3
+  },
+  {
+    "doctor_id": 24,
+    "doctor_name": "Dr Tanya Bhatt",
+    "specialization": "Dermatologist",
+    "experience_years": 11,
+    "hospital": "Fortis Hospital",
+    "consultation_fee": 760,
+    "rating": 4.6
+  },
+  {
+    "doctor_id": 25,
+    "doctor_name": "Dr Akash Chauhan",
+    "specialization": "Orthopedic",
+    "experience_years": 9,
+    "hospital": "Medanta Hospital",
+    "consultation_fee": 840,
+    "rating": 4.3
+  },
+  {
+    "doctor_id": 26,
+    "doctor_name": "Dr Shalini Kapoor",
+    "specialization": "Pediatrician",
+    "experience_years": 12,
+    "hospital": "Apollo Hospital",
+    "consultation_fee": 680,
+    "rating": 4.6
+  },
+  {
+    "doctor_id": 27,
+    "doctor_name": "Dr Mohit Bansal",
+    "specialization": "ENT Specialist",
+    "experience_years": 10,
+    "hospital": "Max Hospital",
+    "consultation_fee": 660,
+    "rating": 4.4
+  },
+  {
+    "doctor_id": 28,
+    "doctor_name": "Dr Priti Shah",
+    "specialization": "Gynecologist",
+    "experience_years": 14,
+    "hospital": "Fortis Hospital",
+    "consultation_fee": 940,
+    "rating": 4.7
+  },
+  {
+    "doctor_id": 29,
+    "doctor_name": "Dr Omar Siddiqui",
+    "specialization": "Pulmonologist",
+    "experience_years": 11,
+    "hospital": "Apollo Hospital",
+    "consultation_fee": 870,
+    "rating": 4.5
+  },
+  {
+    "doctor_id": 30,
+    "doctor_name": "Dr Deepak Joshi",
+    "specialization": "Endocrinologist",
+    "experience_years": 9,
+    "hospital": "Medanta Hospital",
+    "consultation_fee": 930,
+    "rating": 4.4
+  },
+  {
+    "doctor_id": 31,
+    "doctor_name": "Dr Alok Verma",
+    "specialization": "Cardiologist",
+    "experience_years": 13,
+    "hospital": "AIIMS Delhi",
+    "consultation_fee": 1020,
+    "rating": 4.8
+  },
+  {
+    "doctor_id": 32,
+    "doctor_name": "Dr Neeraj Bhat",
+    "specialization": "Neurologist",
+    "experience_years": 10,
+    "hospital": "Fortis Hospital",
+    "consultation_fee": 915,
+    "rating": 4.5
+  },
+  {
+    "doctor_id": 33,
+    "doctor_name": "Dr Sunita Patel",
+    "specialization": "General Physician",
+    "experience_years": 8,
+    "hospital": "Apollo Hospital",
+    "consultation_fee": 510,
+    "rating": 4.3
+  },
+  {
+    "doctor_id": 34,
+    "doctor_name": "Dr Komal Jain",
+    "specialization": "Dermatologist",
+    "experience_years": 9,
+    "hospital": "Max Hospital",
+    "consultation_fee": 710,
+    "rating": 4.4
+  },
+  {
+    "doctor_id": 35,
+    "doctor_name": "Dr Vikram Singh",
+    "specialization": "Orthopedic",
+    "experience_years": 15,
+    "hospital": "Medanta Hospital",
+    "consultation_fee": 900,
+    "rating": 4.7
+  },
+  {
+    "doctor_id": 36,
+    "doctor_name": "Dr Ramesh Iyer",
+    "specialization": "Pediatrician",
+    "experience_years": 11,
+    "hospital": "Apollo Hospital",
+    "consultation_fee": 670,
+    "rating": 4.5
+  },
+  {
+    "doctor_id": 37,
+    "doctor_name": "Dr Aakash Sinha",
+    "specialization": "ENT Specialist",
+    "experience_years": 8,
+    "hospital": "Fortis Hospital",
+    "consultation_fee": 640,
+    "rating": 4.2
+  },
+  {
+    "doctor_id": 38,
+    "doctor_name": "Dr Divya Kapoor",
+    "specialization": "Gynecologist",
+    "experience_years": 12,
+    "hospital": "Max Hospital",
+    "consultation_fee": 930,
+    "rating": 4.6
+  },
+  {
+    "doctor_id": 39,
+    "doctor_name": "Dr Tariq Ahmed",
+    "specialization": "Pulmonologist",
+    "experience_years": 10,
+    "hospital": "Medanta Hospital",
+    "consultation_fee": 860,
+    "rating": 4.4
+  },
+  {
+    "doctor_id": 40,
+    "doctor_name": "Dr Seema Nair",
+    "specialization": "Endocrinologist",
+    "experience_years": 14,
+    "hospital": "Apollo Hospital",
+    "consultation_fee": 980,
+    "rating": 4.7
+  },
+  {
+    "doctor_id": 41,
+    "doctor_name": "Dr Vivek Saxena",
+    "specialization": "Cardiologist",
+    "experience_years": 9,
+    "hospital": "Fortis Hospital",
+    "consultation_fee": 810,
+    "rating": 4.3
+  },
+  {
+    "doctor_id": 42,
+    "doctor_name": "Dr Ajay Pandey",
+    "specialization": "Neurologist",
+    "experience_years": 13,
+    "hospital": "AIIMS Delhi",
+    "consultation_fee": 950,
+    "rating": 4.6
+  },
+  {
+    "doctor_id": 43,
+    "doctor_name": "Dr Ruchi Aggarwal",
+    "specialization": "General Physician",
+    "experience_years": 6,
+    "hospital": "Max Hospital",
+    "consultation_fee": 470,
+    "rating": 4.2
+  },
+  {
+    "doctor_id": 44,
+    "doctor_name": "Dr Swati Khurana",
+    "specialization": "Dermatologist",
+    "experience_years": 12,
+    "hospital": "Apollo Hospital",
+    "consultation_fee": 740,
+    "rating": 4.5
+  },
+  {
+    "doctor_id": 45,
+    "doctor_name": "Dr Hemant Choudhary",
+    "specialization": "Orthopedic",
+    "experience_years": 11,
+    "hospital": "Medanta Hospital",
+    "consultation_fee": 870,
+    "rating": 4.4
+  },
+  {
+    "doctor_id": 46,
+    "doctor_name": "Dr Lakshmi Rao",
+    "specialization": "Pediatrician",
+    "experience_years": 10,
+    "hospital": "Fortis Hospital",
+    "consultation_fee": 650,
+    "rating": 4.3
+  },
+  {
+    "doctor_id": 47,
+    "doctor_name": "Dr Harsh Vardhan",
+    "specialization": "ENT Specialist",
+    "experience_years": 14,
+    "hospital": "AIIMS Delhi",
+    "consultation_fee": 720,
+    "rating": 4.6
+  },
+  {
+    "doctor_id": 48,
+    "doctor_name": "Dr Neha Saxena",
+    "specialization": "Gynecologist",
+    "experience_years": 9,
+    "hospital": "Max Hospital",
+    "consultation_fee": 910,
+    "rating": 4.5
+  },
+  {
+    "doctor_id": 49,
+    "doctor_name": "Dr Adil Khan",
+    "specialization": "Pulmonologist",
+    "experience_years": 12,
+    "hospital": "Medanta Hospital",
+    "consultation_fee": 880,
+    "rating": 4.6
+  },
+  {
+    "doctor_id": 50,
+    "doctor_name": "Dr Pankaj Mittal",
+    "specialization": "Endocrinologist",
+    "experience_years": 11,
+    "hospital": "Apollo Hospital",
+    "consultation_fee": 960,
+    "rating": 4.5
+  }
+]

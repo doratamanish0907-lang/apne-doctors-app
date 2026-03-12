@@ -1,0 +1,452 @@
+[
+  {
+    "diagnosis": "Flu",
+    "symptoms": [
+      "fever",
+      "cough",
+      "fatigue"
+    ],
+    "recommended_specialization": "General Physician"
+  },
+  {
+    "diagnosis": "Migraine",
+    "symptoms": [
+      "headache",
+      "nausea",
+      "sensitivity to light"
+    ],
+    "recommended_specialization": "Neurologist"
+  },
+  {
+    "diagnosis": "Skin Infection",
+    "symptoms": [
+      "itching",
+      "redness",
+      "rash"
+    ],
+    "recommended_specialization": "Dermatologist"
+  },
+  {
+    "diagnosis": "Heart Disease",
+    "symptoms": [
+      "chest pain",
+      "shortness of breath",
+      "fatigue"
+    ],
+    "recommended_specialization": "Cardiologist"
+  },
+  {
+    "diagnosis": "Asthma",
+    "symptoms": [
+      "wheezing",
+      "cough",
+      "shortness of breath"
+    ],
+    "recommended_specialization": "Pulmonologist"
+  },
+  {
+    "diagnosis": "Diabetes",
+    "symptoms": [
+      "frequent urination",
+      "excess thirst",
+      "fatigue"
+    ],
+    "recommended_specialization": "Endocrinologist"
+  },
+  {
+    "diagnosis": "Ear Infection",
+    "symptoms": [
+      "ear pain",
+      "hearing loss",
+      "fever"
+    ],
+    "recommended_specialization": "ENT Specialist"
+  },
+  {
+    "diagnosis": "Pregnancy Checkup",
+    "symptoms": [
+      "missed period",
+      "nausea",
+      "fatigue"
+    ],
+    "recommended_specialization": "Gynecologist"
+  },
+  {
+    "diagnosis": "Bone Fracture",
+    "symptoms": [
+      "pain",
+      "swelling",
+      "inability to move"
+    ],
+    "recommended_specialization": "Orthopedic"
+  },
+  {
+    "diagnosis": "Child Fever",
+    "symptoms": [
+      "fever",
+      "irritability",
+      "fatigue"
+    ],
+    "recommended_specialization": "Pediatrician"
+  },
+  {
+    "diagnosis": "Bronchitis",
+    "symptoms": [
+      "cough",
+      "mucus",
+      "fatigue"
+    ],
+    "recommended_specialization": "Pulmonologist"
+  },
+  {
+    "diagnosis": "Hypertension",
+    "symptoms": [
+      "headache",
+      "dizziness",
+      "blurred vision"
+    ],
+    "recommended_specialization": "Cardiologist"
+  },
+  {
+    "diagnosis": "Acne",
+    "symptoms": [
+      "pimples",
+      "redness",
+      "skin irritation"
+    ],
+    "recommended_specialization": "Dermatologist"
+  },
+  {
+    "diagnosis": "Anemia",
+    "symptoms": [
+      "fatigue",
+      "pale skin",
+      "dizziness"
+    ],
+    "recommended_specialization": "General Physician"
+  },
+  {
+    "diagnosis": "Thyroid Disorder",
+    "symptoms": [
+      "weight gain",
+      "fatigue",
+      "hair loss"
+    ],
+    "recommended_specialization": "Endocrinologist"
+  },
+  {
+    "diagnosis": "Sinusitis",
+    "symptoms": [
+      "headache",
+      "facial pain",
+      "nasal congestion"
+    ],
+    "recommended_specialization": "ENT Specialist"
+  },
+  {
+    "diagnosis": "Allergy",
+    "symptoms": [
+      "sneezing",
+      "itching",
+      "runny nose"
+    ],
+    "recommended_specialization": "General Physician"
+  },
+  {
+    "diagnosis": "Pneumonia",
+    "symptoms": [
+      "fever",
+      "chills",
+      "cough"
+    ],
+    "recommended_specialization": "Pulmonologist"
+  },
+  {
+    "diagnosis": "Arthritis",
+    "symptoms": [
+      "joint pain",
+      "swelling",
+      "stiffness"
+    ],
+    "recommended_specialization": "Orthopedic"
+  },
+  {
+    "diagnosis": "Conjunctivitis",
+    "symptoms": [
+      "red eyes",
+      "itching",
+      "watery eyes"
+    ],
+    "recommended_specialization": "General Physician"
+  },
+  {
+    "diagnosis": "Tonsillitis",
+    "symptoms": [
+      "sore throat",
+      "fever",
+      "difficulty swallowing"
+    ],
+    "recommended_specialization": "ENT Specialist"
+  },
+  {
+    "diagnosis": "Gastritis",
+    "symptoms": [
+      "stomach pain",
+      "nausea",
+      "vomiting"
+    ],
+    "recommended_specialization": "General Physician"
+  },
+  {
+    "diagnosis": "Obesity",
+    "symptoms": [
+      "weight gain",
+      "fatigue",
+      "breathlessness"
+    ],
+    "recommended_specialization": "Endocrinologist"
+  },
+  {
+    "diagnosis": "Back Pain",
+    "symptoms": [
+      "lower back pain",
+      "stiffness",
+      "difficulty bending"
+    ],
+    "recommended_specialization": "Orthopedic"
+  },
+  {
+    "diagnosis": "Depression",
+    "symptoms": [
+      "sadness",
+      "fatigue",
+      "loss of interest"
+    ],
+    "recommended_specialization": "Neurologist"
+  },
+  {
+    "diagnosis": "Insomnia",
+    "symptoms": [
+      "difficulty sleeping",
+      "fatigue",
+      "irritability"
+    ],
+    "recommended_specialization": "Neurologist"
+  },
+  {
+    "diagnosis": "Chickenpox",
+    "symptoms": [
+      "fever",
+      "rash",
+      "itching"
+    ],
+    "recommended_specialization": "General Physician"
+  },
+  {
+    "diagnosis": "Malaria",
+    "symptoms": [
+      "fever",
+      "chills",
+      "sweating"
+    ],
+    "recommended_specialization": "General Physician"
+  },
+  {
+    "diagnosis": "Dengue",
+    "symptoms": [
+      "fever",
+      "headache",
+      "joint pain"
+    ],
+    "recommended_specialization": "General Physician"
+  },
+  {
+    "diagnosis": "Tuberculosis",
+    "symptoms": [
+      "cough",
+      "weight loss",
+      "night sweats"
+    ],
+    "recommended_specialization": "Pulmonologist"
+  },
+  {
+    "diagnosis": "Kidney Stones",
+    "symptoms": [
+      "back pain",
+      "nausea",
+      "blood in urine"
+    ],
+    "recommended_specialization": "General Physician"
+  },
+  {
+    "diagnosis": "Appendicitis",
+    "symptoms": [
+      "abdominal pain",
+      "nausea",
+      "fever"
+    ],
+    "recommended_specialization": "General Physician"
+  },
+  {
+    "diagnosis": "Gallstones",
+    "symptoms": [
+      "abdominal pain",
+      "nausea",
+      "bloating"
+    ],
+    "recommended_specialization": "General Physician"
+  },
+  {
+    "diagnosis": "Eczema",
+    "symptoms": [
+      "itching",
+      "red skin",
+      "dry skin"
+    ],
+    "recommended_specialization": "Dermatologist"
+  },
+  {
+    "diagnosis": "Psoriasis",
+    "symptoms": [
+      "skin patches",
+      "itching",
+      "redness"
+    ],
+    "recommended_specialization": "Dermatologist"
+  },
+  {
+    "diagnosis": "Food Poisoning",
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "diarrhea"
+    ],
+    "recommended_specialization": "General Physician"
+  },
+  {
+    "diagnosis": "Dehydration",
+    "symptoms": [
+      "dizziness",
+      "dry mouth",
+      "fatigue"
+    ],
+    "recommended_specialization": "General Physician"
+  },
+  {
+    "diagnosis": "Heat Stroke",
+    "symptoms": [
+      "high temperature",
+      "dizziness",
+      "confusion"
+    ],
+    "recommended_specialization": "General Physician"
+  },
+  {
+    "diagnosis": "Cold",
+    "symptoms": [
+      "sneezing",
+      "runny nose",
+      "cough"
+    ],
+    "recommended_specialization": "General Physician"
+  },
+  {
+    "diagnosis": "Laryngitis",
+    "symptoms": [
+      "hoarse voice",
+      "sore throat",
+      "dry cough"
+    ],
+    "recommended_specialization": "ENT Specialist"
+  },
+  {
+    "diagnosis": "Vertigo",
+    "symptoms": [
+      "dizziness",
+      "nausea",
+      "balance issues"
+    ],
+    "recommended_specialization": "Neurologist"
+  },
+  {
+    "diagnosis": "Sciatica",
+    "symptoms": [
+      "leg pain",
+      "back pain",
+      "numbness"
+    ],
+    "recommended_specialization": "Orthopedic"
+  },
+  {
+    "diagnosis": "Osteoporosis",
+    "symptoms": [
+      "bone weakness",
+      "back pain",
+      "fractures"
+    ],
+    "recommended_specialization": "Orthopedic"
+  },
+  {
+    "diagnosis": "Hypoglycemia",
+    "symptoms": [
+      "dizziness",
+      "sweating",
+      "fatigue"
+    ],
+    "recommended_specialization": "Endocrinologist"
+  },
+  {
+    "diagnosis": "Hyperthyroidism",
+    "symptoms": [
+      "weight loss",
+      "rapid heartbeat",
+      "sweating"
+    ],
+    "recommended_specialization": "Endocrinologist"
+  },
+  {
+    "diagnosis": "Bronchial Infection",
+    "symptoms": [
+      "cough",
+      "chest discomfort",
+      "fatigue"
+    ],
+    "recommended_specialization": "Pulmonologist"
+  },
+  {
+    "diagnosis": "Sinus Headache",
+    "symptoms": [
+      "head pain",
+      "nasal pressure",
+      "congestion"
+    ],
+    "recommended_specialization": "ENT Specialist"
+  },
+  {
+    "diagnosis": "Dry Skin",
+    "symptoms": [
+      "itching",
+      "flaky skin",
+      "redness"
+    ],
+    "recommended_specialization": "Dermatologist"
+  },
+  {
+    "diagnosis": "Muscle Strain",
+    "symptoms": [
+      "muscle pain",
+      "swelling",
+      "weakness"
+    ],
+    "recommended_specialization": "Orthopedic"
+  },
+  {
+    "diagnosis": "Eye Infection",
+    "symptoms": [
+      "red eyes",
+      "pain",
+      "watery discharge"
+    ],
+    "recommended_specialization": "General Physician"
+  }
+]

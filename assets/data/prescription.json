@@ -1,0 +1,342 @@
+[
+  {
+    "diagnosis": "Flu",
+    "medicines": [
+      "Paracetamol",
+      "Ibuprofen"
+    ]
+  },
+  {
+    "diagnosis": "Migraine",
+    "medicines": [
+      "Sumatriptan",
+      "Ibuprofen"
+    ]
+  },
+  {
+    "diagnosis": "Skin Infection",
+    "medicines": [
+      "Hydrocortisone Cream",
+      "Clotrimazole"
+    ]
+  },
+  {
+    "diagnosis": "Heart Disease",
+    "medicines": [
+      "Aspirin",
+      "Atorvastatin"
+    ]
+  },
+  {
+    "diagnosis": "Asthma",
+    "medicines": [
+      "Salbutamol Inhaler",
+      "Budesonide"
+    ]
+  },
+  {
+    "diagnosis": "Diabetes",
+    "medicines": [
+      "Metformin",
+      "Insulin"
+    ]
+  },
+  {
+    "diagnosis": "Ear Infection",
+    "medicines": [
+      "Amoxicillin",
+      "Paracetamol"
+    ]
+  },
+  {
+    "diagnosis": "Pregnancy Checkup",
+    "medicines": [
+      "Folic Acid",
+      "Iron Supplements"
+    ]
+  },
+  {
+    "diagnosis": "Bone Fracture",
+    "medicines": [
+      "Calcium Tablets",
+      "Pain Relievers"
+    ]
+  },
+  {
+    "diagnosis": "Child Fever",
+    "medicines": [
+      "Paracetamol Syrup",
+      "Ibuprofen Syrup"
+    ]
+  },
+  {
+    "diagnosis": "Bronchitis",
+    "medicines": [
+      "Azithromycin",
+      "Cough Syrup"
+    ]
+  },
+  {
+    "diagnosis": "Hypertension",
+    "medicines": [
+      "Amlodipine",
+      "Losartan"
+    ]
+  },
+  {
+    "diagnosis": "Acne",
+    "medicines": [
+      "Benzoyl Peroxide",
+      "Clindamycin Gel"
+    ]
+  },
+  {
+    "diagnosis": "Anemia",
+    "medicines": [
+      "Iron Tablets",
+      "Vitamin B12"
+    ]
+  },
+  {
+    "diagnosis": "Thyroid Disorder",
+    "medicines": [
+      "Levothyroxine"
+    ]
+  },
+  {
+    "diagnosis": "Sinusitis",
+    "medicines": [
+      "Amoxicillin",
+      "Nasal Spray"
+    ]
+  },
+  {
+    "diagnosis": "Allergy",
+    "medicines": [
+      "Cetirizine",
+      "Antihistamines"
+    ]
+  },
+  {
+    "diagnosis": "Pneumonia",
+    "medicines": [
+      "Azithromycin",
+      "Amoxicillin"
+    ]
+  },
+  {
+    "diagnosis": "Arthritis",
+    "medicines": [
+      "Diclofenac",
+      "Ibuprofen"
+    ]
+  },
+  {
+    "diagnosis": "Conjunctivitis",
+    "medicines": [
+      "Antibiotic Eye Drops"
+    ]
+  },
+  {
+    "diagnosis": "Tonsillitis",
+    "medicines": [
+      "Amoxicillin",
+      "Pain Relievers"
+    ]
+  },
+  {
+    "diagnosis": "Gastritis",
+    "medicines": [
+      "Omeprazole",
+      "Antacids"
+    ]
+  },
+  {
+    "diagnosis": "Obesity",
+    "medicines": [
+      "Orlistat"
+    ]
+  },
+  {
+    "diagnosis": "Back Pain",
+    "medicines": [
+      "Ibuprofen",
+      "Muscle Relaxant"
+    ]
+  },
+  {
+    "diagnosis": "Depression",
+    "medicines": [
+      "Sertraline",
+      "Fluoxetine"
+    ]
+  },
+  {
+    "diagnosis": "Insomnia",
+    "medicines": [
+      "Melatonin",
+      "Zolpidem"
+    ]
+  },
+  {
+    "diagnosis": "Chickenpox",
+    "medicines": [
+      "Calamine Lotion",
+      "Antihistamines"
+    ]
+  },
+  {
+    "diagnosis": "Malaria",
+    "medicines": [
+      "Artemisinin",
+      "Paracetamol"
+    ]
+  },
+  {
+    "diagnosis": "Dengue",
+    "medicines": [
+      "Paracetamol",
+      "Oral Rehydration Salts"
+    ]
+  },
+  {
+    "diagnosis": "Tuberculosis",
+    "medicines": [
+      "Isoniazid",
+      "Rifampicin"
+    ]
+  },
+  {
+    "diagnosis": "Kidney Stones",
+    "medicines": [
+      "Tamsulosin",
+      "Pain Relievers"
+    ]
+  },
+  {
+    "diagnosis": "Appendicitis",
+    "medicines": [
+      "Antibiotics",
+      "Pain Relievers"
+    ]
+  },
+  {
+    "diagnosis": "Gallstones",
+    "medicines": [
+      "Ursodiol"
+    ]
+  },
+  {
+    "diagnosis": "Eczema",
+    "medicines": [
+      "Hydrocortisone Cream",
+      "Moisturizer"
+    ]
+  },
+  {
+    "diagnosis": "Psoriasis",
+    "medicines": [
+      "Coal Tar Cream",
+      "Corticosteroids"
+    ]
+  },
+  {
+    "diagnosis": "Food Poisoning",
+    "medicines": [
+      "Oral Rehydration Salts",
+      "Antibiotics"
+    ]
+  },
+  {
+    "diagnosis": "Dehydration",
+    "medicines": [
+      "Electrolyte Solution"
+    ]
+  },
+  {
+    "diagnosis": "Heat Stroke",
+    "medicines": [
+      "Oral Rehydration Salts",
+      "Paracetamol"
+    ]
+  },
+  {
+    "diagnosis": "Cold",
+    "medicines": [
+      "Paracetamol",
+      "Antihistamines"
+    ]
+  },
+  {
+    "diagnosis": "Laryngitis",
+    "medicines": [
+      "Ibuprofen",
+      "Voice Rest"
+    ]
+  },
+  {
+    "diagnosis": "Vertigo",
+    "medicines": [
+      "Betahistine"
+    ]
+  },
+  {
+    "diagnosis": "Sciatica",
+    "medicines": [
+      "Ibuprofen",
+      "Muscle Relaxant"
+    ]
+  },
+  {
+    "diagnosis": "Osteoporosis",
+    "medicines": [
+      "Calcium",
+      "Vitamin D"
+    ]
+  },
+  {
+    "diagnosis": "Hypoglycemia",
+    "medicines": [
+      "Glucose Tablets"
+    ]
+  },
+  {
+    "diagnosis": "Hyperthyroidism",
+    "medicines": [
+      "Methimazole"
+    ]
+  },
+  {
+    "diagnosis": "Bronchial Infection",
+    "medicines": [
+      "Antibiotics",
+      "Cough Syrup"
+    ]
+  },
+  {
+    "diagnosis": "Sinus Headache",
+    "medicines": [
+      "Pain Relievers",
+      "Nasal Spray"
+    ]
+  },
+  {
+    "diagnosis": "Dry Skin",
+    "medicines": [
+      "Moisturizing Cream"
+    ]
+  },
+  {
+    "diagnosis": "Muscle Strain",
+    "medicines": [
+      "Ibuprofen",
+      "Muscle Relaxant"
+    ]
+  },
+  {
+    "diagnosis": "Eye Infection",
+    "medicines": [
+      "Antibiotic Eye Drops"
+    ]
+  }
+]
